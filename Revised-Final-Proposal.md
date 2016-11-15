@@ -19,4 +19,6 @@ Arduino hardware, Processing software, Camera, Projector
 * November-27 decorate the screen, make it like a mirror.
 * November 30- demo #2 (present project progress) / portfolio of semester work due (minus final projects). Show the entire exhibition
 
+![](https://68.media.tumblr.com/11d63745c0486681f8a5f6c920afaf88/tumblr_ogn2viowTq1qevt7to1_540.jpg)
+
 
