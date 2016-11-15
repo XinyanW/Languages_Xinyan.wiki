@@ -4,4 +4,4 @@ Welcome to the Languages_Xinyan wiki!
  
 [Final Proposal](https://github.com/XinyanW/Languages_Xinyan/wiki/Final-Project-Proposal)
 
-[Revised Final Proposal](https://github.com/RXinyanW/Languages_Xinyan/wiki/Revised-Final-Proposal)
+[Revised Final Proposal](https://github.com/XinyanW/Languages_Xinyan/wiki/Revised-Final-Proposal)
