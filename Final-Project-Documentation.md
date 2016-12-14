@@ -1,9 +1,11 @@
-### _I Am Searching You,_ 2016
+## _I Am Searching You,_ 2016
 Video installation
 
 60cm × 3cm × 210cm
 
 Wood, camera, video, sound 
+
+### Description & How to use it 
 
 I am searching you is a live camera video installation. The appearance of the installation is a common closet. When it is not open, A sound played in the closet is a discussion of a crowd of people. They are exclaiming, saying like “oh my god”, “it is awesome”, “it is amazing ”. Spectators are attracted by the sound in the closet. When they open the door, they will see a camera that is searching different parts of their face and sound will change to “I am searching you”. 
 
