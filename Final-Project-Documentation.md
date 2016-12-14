@@ -11,7 +11,7 @@ I am searching you is a live camera video installation. The appearance of the in
 
 In this piece, I hole people cloud have the  experience that I am searching something, However, I am the one who are being searching. Search could have a lot of meanings. It can show your interesting, your purposes, your intentions, your secrets, your thought. I think it is a mirror that could reflect you. Finally, what you have been searching is you. 
 
-Evaluation: During the final exhibition, people almost interacted with my project as my expected. I used sound to attract people’s curiosities instead of using a visible introduction. I think the vision part could be better, a camera tracks your face is not enough unexpected. I hope people open the door can have a unexpected surprises. And the first sound that attract people to open the door could more mysterious.It could change to some whispers that will be better. 
+**Evaluation**: During the final exhibition, people almost interacted with my project as my expected. I used sound to attract people’s curiosities instead of using a visible introduction. I think the vision part could be better, a camera tracks your face is not enough unexpected. I hope people open the door can have a unexpected surprises. And the first sound that attract people to open the door could more mysterious.It could change to some whispers that will be better. 
 
 [The link of video](https://youtu.be/AltbaOVPix0)
 
